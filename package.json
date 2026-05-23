@@ -1,0 +1,18 @@
+{
+  "name": "uplift-manyger",
+  "private": true,
+  "scripts": {
+    "dev:api": "pnpm --filter api dev",
+    "test:api": "pnpm --filter api test",
+    "lint:api": "pnpm --filter api lint",
+    "test:all": "pnpm --filter api test",
+    "lint:all": "pnpm --filter api lint"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["better-sqlite3", "esbuild"]
+  }
+}
